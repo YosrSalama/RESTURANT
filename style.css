@@ -1,0 +1,371 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#home {
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: url(./canva-delicious-italian-pizza-MADapW4lK9o.jpg) center center/cover no-repeat;
+    color: white;
+    position: relative;
+
+}
+
+#home::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgb(0, 0, 0, 0.6);
+
+}
+
+#home * {
+    z-index: 5;
+}
+
+img {
+    margin-left: 10px;
+    width: 70px;
+    margin-top: 10px;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+
+}
+
+a {
+    text-decoration: none;
+    padding: 7px;
+    margin-right: 7px;
+    color: white;
+}
+
+a:hover {
+    border-bottom: 2px solid yellow;
+
+}
+
+span {
+    color: yellow;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+}
+
+.link {
+    border: 2px solid white;
+    padding: 5px 10px;
+    border-radius: 30px;
+    color: white;
+    margin-top: 10px;
+
+}
+
+.link:hover {
+    background-color: yellow;
+}
+
+.container2 {
+    margin: 0 7rem;
+    height: 100vh;
+}
+
+#about {
+    height: 70vh;
+}
+
+.title {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.content2 p {
+    width: 60%;
+    margin-bottom: 50px;
+    color: grey;
+    line-height: 1.5;
+}
+
+.one {
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 5px 10px;
+
+
+}
+
+.one:hover {
+    background-color: yellow;
+}
+
+.content2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.two {
+    width: 50%;
+    height: 50%;
+}
+
+
+#offers {
+    background-color: black;
+    text-align: center;
+    height: 70vh;
+}
+
+h3 {
+    color: yellow;
+    font-size: 30px;
+    margin-bottom: 15px;
+
+}
+
+#offers p {
+    color: white;
+}
+
+.content3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+
+
+
+
+}
+
+.content3 img {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+#menue h2 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+#menue.title p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+#menue .content4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#menue .content4 img {
+    width: 70px;
+    border-radius: 50%;
+    margin-right: 20px;
+    margin-right: 30px;
+}
+
+h5 {
+    color: black;
+    border-bottom: 1px dashed gray;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.a div,
+.b div {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+#menue .container .content4 .a span,
+#menue .container .content4 .b span {
+    top: 70px;
+    position: absolute;
+    right: 20px;
+}
+
+#menue .btn1 {
+    background-color: yellow;
+    color: white;
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 30px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+}
+
+#menue .btn1:hover {
+    background-color: black;
+}
+
+#daytime {
+    background-color: yellow;
+    color: white;
+    height: 30vh;
+}
+
+#daytime .content5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#daytime .content5 img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+#daytime .content div {
+    display: flex;
+    flex-direction: column;
+}
+
+h6 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+#gallery {
+    background-color: black;
+    height: 80vh;
+    margin-top: 10px;
+    padding: 10px;
+
+}
+
+#gallery h2 {
+    margin-bottom: 20px;
+    color: white;
+    text-align: center;
+
+}
+
+#gallery img {
+    width: 300px;
+    height: 150px;
+    border-radius: 30px;
+    margin: 20px;
+    opacity: 0.8;
+
+}
+
+#gallery .container {
+    margin: 7rem;
+}
+
+#gallery img:hover {
+    opacity: 1;
+}
+
+#contact h3 {
+    color: black;
+    font-size: 15px;
+}
+
+#contact .container {
+    margin: 7rem;
+}
+
+#contact .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#contact .contact1 i {
+    color: yellow;
+    margin: 10px;
+}
+
+#contact .contact1 p {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+#contact .container .contact2 input {
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    padding: 15px;
+    margin: 10px;
+    background-color: beige;
+    border: none;
+}
+
+#contact .container .contact2 textarea {
+    width: 700px;
+    height: 100px;
+    background-color: beige;
+    margin-bottom: 10px;
+}
+
+#contact .btn2 {
+    color: white;
+    background-color: yellow;
+    padding: 5px 10px;
+    border: 1px solid yellow;
+    border-radius: 30px;
+}
+
+#contact .btn2:hover {
+    background-color: grey;
+}
+
+#contact .contact1 a i {
+
+    color: grey;
+
+
+}
+
+#contact .contact1 a i:hover {
+    color: yellow;
+}
+
+#footer {
+    background-color: grey;
+    color: white;
+    padding: 15PX;
+    text-align: center;
+
+}
